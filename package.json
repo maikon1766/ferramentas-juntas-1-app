@@ -1,0 +1,51 @@
+{
+  "name": "ferramentas-juntas-1",
+  "version": "1.0.0",
+  "description": "Ferramentas-Juntas (1)",
+  "author": "Maikon",
+  "private": true,
+  "main": "electron/main.cjs",
+  "portaDoPrograma": 7774,
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.maikon1766.ferramentasjuntas1.pc",
+    "productName": "Ferramentas-Juntas (1)",
+    "executableName": "ferramentas-juntas-1",
+    "directories": {
+      "output": "release"
+    },
+    "asar": false,
+    "files": [
+      "**/*",
+      "!android/**",
+      "!.github/**",
+      "!release/**",
+      "!exe/**",
+      "!node_modules/.cache/**",
+      "!*.zip",
+      "!.sk/**",
+      "!apk.config.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icons/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Ferramentas-Juntas (1)",
+      "artifactName": "ferramentas-juntas-1-Instalar.exe"
+    },
+    "portable": {
+      "artifactName": "ferramentas-juntas-1-sem-instalar.exe"
+    }
+  }
+}
