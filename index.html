@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Minhas ferramentas</title>
+<link rel="stylesheet" href="css/app.css">
+  <!-- PWA:inicio (gerado pelo Mini SK — pode refazer no painel 📱 PWA) -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#00ffff">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Meu primeiro">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+      addEventListener('load', function () { navigator.serviceWorker.register('service-worker.js').catch(function (e) { console.warn('Service worker:', e); }); });
+    }
+  </script>
+  <!-- PWA:fim -->
+</head>
+<body>
+  <header id="topo"><span id="logo"></span><span id="titulo"></span><button id="tema" title="Claro / escuro">🌓</button></header>
+  <main id="corpo"><div id="lista" hidden></div><div id="telas"></div></main>
+  <nav id="abas"></nav>
+  <script>window.SK_APP_NOME = "Minhas ferramentas";</script>
+  <script src="telas/colecionador.js"></script>
+  <script src="telas/destravar.js"></script>
+  <script src="telas/juntador-plus.js"></script>
+  <script src="telas/limpa-projeto.js"></script>
+  <script src="telas/monta-projeto.js"></script>
+  <script src="telas/raio-x.js"></script>
+  <script src="telas/sem-chiclete.js"></script>
+  <script src="telas/tsx-para-html-10-12-c.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
